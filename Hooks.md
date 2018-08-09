@@ -4,16 +4,16 @@ Hooks gather the code that allows to bind a "behavior in the front-end" (DOM eve
 
 You can see how they are used in [front-end-tracker/index.js](https://github.com/zaproxy/front-end-tracker/blob/master/index.js).
   * Each hook is instantiated and then receive its options.
-  * In these options is declared the callback function, that will be called every time such a "behavior in the front-end" will happen.
+  * In these options is declared the `callback` function, that will be called every time such a "behavior in the front-end" will happen.
   * In our case, this callback function pushes a "report" to the mailbox.
 
 Their implementation depend on which "behavior in the front-end" they correspond to.
 
-The basic idea is as follows, for example if we want to create a hook around a `sample-front-function`:
-  * keep a reference to the "normal" function
-  * replace it's implementation to
-     - do the reporting
-     - then call the expected function
+The basic idea is as follows, for example if we want to create a hook around a `sample-front-function` (exposed by an API available in the browser):
+  * keep a reference to the `sample-front-function` function
+  * replace it's implementation by a function which:
+     - report the necessary content: `do-some-reporting()`
+     - then call the saved function, thus triggering the expected behavior
 
 ```javascript
 real-sample-front-fn = sample-front-fn;
