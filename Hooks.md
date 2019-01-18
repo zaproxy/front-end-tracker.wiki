@@ -2,7 +2,7 @@
 
 Hooks gather the code that allows to bind a "behavior in the front-end" (DOM event, Storage interaction, DOM mutations, Network access, etc.) to a function that will feed the `mailbox`.
 
-You can see how they are used in [front-end-tracker/index.js](https://github.com/zaproxy/front-end-tracker/blob/master/index.js).
+You can see how they are used in [front-end-tracker/src/index.js](https://github.com/zaproxy/front-end-tracker/blob/master/src/index.js).
 You can learn more about how to use them in the [API documentation](https://github.com/zaproxy/front-end-tracker/wiki#api-documentation) (has to be generated locally).
   * Each hook is instantiated and then receive its options.
   * In these options is declared the `callback` function, that will be called every time such a "behavior in the front-end" will happen.
