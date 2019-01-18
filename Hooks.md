@@ -35,7 +35,7 @@ So far, the following hooks have been implemented:
 
 ## Create and update
 
-Hooks are defined in the following folder: [front-end-tracker/hooks](https://github.com/zaproxy/front-end-tracker/tree/master/hooks) .
+Hooks are defined in the following folder: [front-end-tracker/src/hooks](https://github.com/zaproxy/front-end-tracker/tree/master/src/hooks) .
 
 `StorageHook` has been written for this project. It does not have any particular options.
 
